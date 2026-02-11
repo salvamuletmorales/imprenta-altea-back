@@ -27,7 +27,7 @@ Este proyecto contiene el backend de la aplicación, construido con **Express.js
 1. Clonar el repositorio:
 
 ```bash
-git clone https://github.com/tu-usuario/mi-app-backend.git
+git clone https://github.com/salvamuletmorales/imprenta-altea-back.git
 cd ruta_proyecto
 npm install
 # o
